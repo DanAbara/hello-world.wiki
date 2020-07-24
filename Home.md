@@ -15,6 +15,9 @@ With Git 1.7.10 and later, add ``--single-branch`` to prevent fetching of all br
 
     $ git clone -b my-branch --single-branch https://github.com/user/myproject.git
 
+To view all branches
+
+    $ git branch -a
 
 ### Clone a Git Repo to a Specific tag
     # clone the repo
