@@ -1,6 +1,4 @@
-Valid as at 03/12/2020
-
-To develop on a certain tag:
+To develop on a certain tag/older version (Ubuntu 18.04 LTS):
 
 ### Clone/download the source code.
 
@@ -16,4 +14,9 @@ To develop on a certain tag:
 
 `git submodule update --init --recursive`
 
+### Run setup script
+`bash ./Tools/setup/ubuntu.sh
+
 This step should be done **after** checking out the needed version. 
+
+Last updated: 03/12/2020
