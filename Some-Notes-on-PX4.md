@@ -10,13 +10,9 @@ To develop on a certain tag/older version (Ubuntu 18.04 LTS):
 
 `git checkout v1.10.2`
 
-### Update submodules
-
-`git submodule update --init --recursive`
-
 ### Run setup script
 `bash ./Tools/setup/ubuntu.sh
 
-This step should be done **after** checking out the needed version. 
+Restart OS and then proceed to build px4.
 
 Last updated: 03/12/2020
