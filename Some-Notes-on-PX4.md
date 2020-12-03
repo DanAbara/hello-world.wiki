@@ -11,7 +11,8 @@ To develop on a certain tag/older version (Ubuntu 18.04 LTS):
 `git checkout v1.10.2`
 
 ### Run setup script
-`bash ./Tools/setup/ubuntu.sh
+
+`bash ./Tools/setup/ubuntu.sh`
 
 Restart OS and then proceed to build px4.
 
