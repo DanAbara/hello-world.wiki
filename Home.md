@@ -29,7 +29,9 @@ To view all branches
     # switch to your chosen tag
     $ git checkout [tag]
 
-Switching to a specific tag only will not save local commits as HEAD will still be at Master. For that you need to create a branch from the tag, eg.
+Switching to a specific tag only will puts you in 'detached HEAD' state. You can make changes and commit hem and these commits can be discarded without impacting any other branches by simply performing another checkout. 
+
+To create a new branch to retain commits, create a branch. For example,
     
     $ git checkout tags/[v1.10] -b [v1.10-new-feature]
     Switched to a new branch 'v1.10-new-feature'
