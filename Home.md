@@ -47,8 +47,8 @@ You can then create a pull request to merge changes to master.
     $ git log --pretty --abbrev-commit
     $ git log --oneline
     
-### Sync fork with original repo
-First check origin and add upstream
+### Sync fork with original repository (Upstream)
+First check remote and add upstream
     
     $ git remote -v
     $ git remote add upstream https://github.com/[OriginalOwner]/[OriginalProject].git
@@ -62,6 +62,20 @@ Checkout your fork's master and then merge changes from upstream into it
     $ git checkout master
     $ git merge upstream/master
     
+### Sync local repository with Github (with your fork for example)
+First ensure your remote `origin` is up to date, then fetch your online repository.
+
+    $ git fetch origin [branch]
+
+`branch` may be `master` or any other branch as required. Let us use `master` as example.
+
+    $ git fetch origin master
+
+Checkout the branch and merge the changes
+
+    $ git checkout master
+    $ git merge origin/master
+   
 Add and commit new changes
     
     $ git add
