@@ -103,7 +103,7 @@ Update origin
 ### Sources
 Setup Git
 
-http://swcarpentry.github.io/git-novice/02-setup/
+https://swcarpentry.github.io/git-novice/02-setup.html
 
 https://www.earthdatascience.org/workshops/intro-version-control-git/basic-git-commands/
 
